@@ -1,0 +1,10 @@
+# Ignore uploads folder
+uploads/
+
+# Ignore OS files
+Thumbs.db
+.DS_Store
+
+# Ignore PHPStorm/VSCode settings
+.idea/
+.vscode/
